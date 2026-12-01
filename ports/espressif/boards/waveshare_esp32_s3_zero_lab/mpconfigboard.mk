@@ -1,0 +1,21 @@
+# LAB ONLY copy of waveshare_esp32_s3_zero: UART console, USB host built in. Not for upstream.
+USB_VID = 0x303a
+USB_PID = 0x81B4
+USB_PRODUCT = "Waveshare ESP32-S3-Zero"
+USB_MANUFACTURER = "Waveshare Electronics"
+
+IDF_TARGET = esp32s3
+
+CIRCUITPY_ESP_FLASH_MODE = qio
+CIRCUITPY_ESP_FLASH_FREQ = 80m
+CIRCUITPY_ESP_FLASH_SIZE = 4MB
+
+CIRCUITPY_ESP_PSRAM_SIZE = 2MB
+CIRCUITPY_ESP_PSRAM_MODE = qio
+CIRCUITPY_ESP_PSRAM_FREQ = 80m
+
+# Include these Python libraries in firmware.
+FROZEN_MPY_DIRS += $(TOP)/frozen/Adafruit_CircuitPython_NeoPixel
+
+CIRCUITPY_USB_HOST = 1
+CIRCUITPY_MAX3421E = 0
